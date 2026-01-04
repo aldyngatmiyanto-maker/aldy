@@ -1,0 +1,7 @@
+{
+  "name": "Copy of E-Jurnal Wali Kelas Pro",
+  "description": "A comprehensive digital classroom management system for homeroom teachers featuring attendance, behavior logs, seating charts, and AI-powered reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
